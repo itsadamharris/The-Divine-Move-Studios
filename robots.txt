@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thedivinemove.com/sitemap.xml
