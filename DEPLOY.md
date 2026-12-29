@@ -42,6 +42,12 @@ in Cloudflare's dashboard instead (see below). If you deploy via
 **Cloudflare Pages**, it works automatically — which is one reason
 Cloudflare Pages is the better choice here.
 
+`_headers` also sets baseline security headers (CSP, `X-Frame-Options`,
+`X-Content-Type-Options`, `Referrer-Policy`, `Permissions-Policy`). On
+GitHub Pages behind Cloudflare, replicate those with a Cloudflare
+**Rules → Transform Rules → Modify Response Header** rule for `/*` — see
+the same values in `_headers`.
+
 ---
 
 ## 3. The one real risk: video on Cloudflare's free plan
